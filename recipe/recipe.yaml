@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: unidep
-  version: "3.4.2"
+  version: "3.5.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/unidep-${{ version }}.tar.gz
-  sha256: a25987eab7229716911c2883e3426518ba5fe7ff3a940a5d22f220d9ba7f36a3
+  sha256: 99557ca075b023c03252c45c0e8ddd22583ea3b9185b8f14e9e73fd4f956b0f1
 
 build:
   number: 0
